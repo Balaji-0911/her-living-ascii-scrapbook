@@ -1,0 +1,178 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#09070a" />
+    <title>For You — A Little Love Story</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main id="app">
+      
+  <section class="intro-screen" id="introScreen" aria-label="Interactive portrait introduction">
+
+      <!-- Hidden source image -->
+      <img
+          id="portraitImage"
+          src="assets/her-portrait.jpg"
+          alt="Her portrait"
+          hidden
+      />
+
+      <!-- Animated portrait canvas -->
+      <canvas id="portraitCanvas"></canvas>
+
+      <div class="intro-vignette"></div>
+
+      <div class="intro-copy" id="introCopy">
+          <p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+
+          <h1>
+              Some people make<br>
+              <em>the world softer.</em>
+          </h1>
+
+          <p class="intro-sub">And then there's you.</p>
+
+          <button class="primary-btn" id="openBookBtn" type="button">
+              Open your little surprise <span>↗</span>
+          </button>
+      </div>
+
+      <div class="intro-hint" id="introHint">
+          <span class="hint-dot"></span>
+          Move your cursor through the portrait
+      </div>
+
+      <button class="skip-btn" id="skipReveal" type="button">
+          Skip reveal
+      </button>
+
+  </section>
+
+
+      <section class="book-screen hidden" id="bookScreen" aria-label="Interactive scrapbook">
+        <header class="book-topbar">
+          <div class="brand-mark"><span class="brand-heart">♥</span> a little love story</div>
+          <div class="topbar-note">MADE WITH A LITTLE EXTRA LOVE</div>
+          <button class="restart-btn" id="restartBtn" title="Replay the portrait">↺ <span>Replay intro</span></button>
+        </header>
+      <div class="book-stage">
+        <button class="nav-arrow prev-arrow" id="prevPage" aria-label="Previous page">‹</button>
+        <div class="book-shell">
+          <div class="book-spine"></div>
+          <article class="spread active" data-page="0">
+            <section class="paper left-paper cover-left">
+              <div class="paper-no">01 / A NOTE FOR YOU</div>
+              <div class="cover-stamp">made<br>for you</div>
+              <div class="cover-photo polaroid tilt-left"><img src="assets/image4.png" alt="image4"/><span>the prettiest view</span></div>
+              <div class="cover-scribble">♡</div>
+              <p class="cover-small">a collection of little things<br>that remind me of you</p>
+              <div class="tape tape-pink"></div>
+            </section>
+            <section class="paper right-paper cover-right">
+              <div class="cover-kicker">A VERY IMPORTANT PERSON</div>
+              <h2 class="cover-title">Many More Happy Returns of the day<br>Bangarammmmm.</h2>
+              <div class="cover-rule"></div>
+              <p class="cover-dedication">A tiny corner of the my love,<br>made just for you.</p>
+              <div class="cover-flower">✿</div>
+              <div class="cover-date">TURN THE PAGE <span>→</span></div>
+            </section>
+          </article>
+
+          <article class="spread" data-page="1">
+            <section class="paper left-paper collage-left">
+              <div class="paper-no">02 / THE FIRST PAGE</div>
+              <h2 class="page-heading">A face I could<br><em>never get tired of.</em></h2>
+              <div class="big-polaroid"><img src="assets/image6.png" alt="image6"/><span>one of my favourite sights</span></div>
+              <div class="star-doodle">✳</div><div class="tiny-heart">♥</div>
+              <div class="paper-caption">some pictures deserve<br>their own little place.</div>
+            </section>
+            <section class="paper right-paper note-right">
+              <div class="paper-no">A LITTLE REMINDER</div>
+              <div class="note-card">
+                <span class="note-label">PLEASE REMEMBER</span>
+                <p>You don't have to do anything extraordinary to be wonderful.</p>
+                <p class="note-emphasis">Being my bangaram is already enough.</p>
+                <span class="note-heart">♡</span>
+              </div>
+              <div class="mini-photo-row">
+                <div class="mini-polaroid mini-one"><img src="assets/image1.jpeg" alt="image1"/><span>that smile</span></div>
+                <div class="mini-polaroid mini-two"><img src="assets/image3.jpeg" alt="image3"/><span>that glow</span></div>
+              </div>
+              <div class="pressed-flower">✿</div>
+            </section>
+          </article>
+
+          <article class="spread" data-page="2">
+            <section class="paper left-paper details-left">
+              <div class="paper-no">03 / LITTLE DETAILS</div>
+              <h2 class="page-heading">It's the little<br><em>things.</em></h2>
+              <div class="detail-list">
+                  <div><b>01</b><span>The way your smile changes the mood of mine.</span><i>♡</i></div>
+                <div><b>02</b><span>The little things from you make me feel happy.</span><i>✳</i></div>
+                <div><b>03</b><span>you are my favv moment, wishes to see everyday.</span><i>♡</i></div>
+              </div>
+              <div class="red-thread"></div>
+            </section>
+            <section class="paper right-paper memory-right">
+              <div class="paper-no">A PAGE TO KEEP</div>
+              <div class="memory-photo"><img src="assets/image1.jpeg" alt="image1"/><span class="memory-tag">KEEP THIS MOMENT</span></div>
+              <div class="quote-slip"><span>“</span><p>your lips are the most beautiful things ever made, and youbecame my favourite thought.</p><small>— a little note from me</small></div>
+              <div class="sparkle-sticker">✧</div>
+            </section>
+          </article>
+
+          <article class="spread" data-page="3">
+            <section class="paper left-paper letter-left">
+              <div class="paper-no">04 / OPEN WHEN YOU NEED A SMILE</div>
+              <div class="letter-top-flower">❀</div>
+              <h2 class="page-heading">A small letter<br><em>for you.</em></h2>
+              <p class="letter-copy">It have been 4yrs we've been together..Hoping this journey continues to be filled with joy and love you bujjiguu always be for you.. feeling proud of you everyday.. My words may be harsh but my love is always there for you.
+                . and reallyyy I am very lucky to have you in my life.. Love youuuuuuuuuuuuuuuuuuuu my dear bangaramm..
+              </p>
+              <p class="letter-sign">Always cheering for you,</p>
+              <div class="signature">someone who adores you ♡</div>
+            </section>
+            <section class="paper right-paper envelope-right">
+              <div class="paper-no">ONE LAST THING...</div>
+              <div class="envelope-wrap" id="envelopeWrap" role="button" tabindex="0" aria-label="Open the final note">
+                <div class="envelope"><div class="envelope-flap"></div><div class="envelope-heart">♥</div><div class="letter-inside"><span>just for you</span><b>You make<br>life feel a little<br>more beautiful.</b><small>♡</small></div></div>
+              </div>
+              <p class="envelope-instruction">CLICK THE ENVELOPE TO OPEN</p>
+              <div class="final-sparkles">✧　✿　✧</div>
+            </section>
+          </article>
+
+          <article class="spread" data-page="4">
+            <section class="paper left-paper ending-left">
+              <div class="paper-no">05 / THE END? NEVER.</div>
+              <div class="ending-heart">♥</div>
+              <h2 class="ending-title">This little book<br>ends here.</h2>
+              <p>But all the lovely little moments still have pages left to fill. HAPPIEST BIRTHDAY DEAR BANGARAMM!</p>
+              <div class="ending-script">To be continued...</div>
+            </section>
+            <section class="paper right-paper ending-right">
+              <img src="assets/image2.jpeg" alt="image2" class="ending-photo"/>
+              <div class="ending-overlay"></div>
+              <div class="ending-message"><span>AND JUST IN CASE YOU FORGOT</span><h2>You are<br><em>so loved.</em></h2><b>♡</b></div>
+            </section>
+          </article>
+        </div>
+        <button class="nav-arrow next-arrow" id="nextPage" aria-label="Next page">›</button>
+      </div>
+      <footer class="book-controls">
+        <div class="page-label" id="pageLabel">COVER · 01 / 05</div>
+        <div class="page-dots" id="pageDots" aria-label="Page navigation"></div>
+        <div class="control-hint">USE ← → OR THE ARROWS TO TURN PAGES</div>
+      </footer>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
